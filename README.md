@@ -1,4 +1,4 @@
-# Hola, soy Raúl Tomás Neira Pérez 👋
+# Hola, soy Raúl Tomás Neira Pérez 👋🏽🥷🏽
 
 **Técnico Auxiliar en Desarrollo de Software y Apps** (Compuestudio, grado previsto: junio de 2027) y aspirante a práctica profesional.
 
